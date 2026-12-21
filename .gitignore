@@ -1,0 +1,113 @@
+# =========================
+# Environment & Secrets
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# =========================
+# Java / Spring Boot (backend)
+# =========================
+target/
+build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Python / FastAPI (ai-service)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+
+# Local AI models, caches & FAISS vector indices
+*.faiss
+*.index
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.safetensors
+.cache/
+huggingface_cache/
+ai-service/data/
+ai-service/storage/
+ai-service/vector_store/
+
+# =========================
+# Node / React (frontend)
+# =========================
+node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+.eslintcache
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Dataset & Private Files
+# =========================
+# Never commit private or copyrighted research paper PDFs
+dataset/**/*.pdf
+dataset/private/
+dataset/raw/
+dataset/processed/
+dataset/temp/
+
+# =========================
+# IDEs & Editors
+# =========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
